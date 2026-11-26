@@ -1,0 +1,1 @@
+TextHandlern har bara en public metod som ger tillbaka en Texture med önskad text ritad. För att ändra properties av Texture-objektet måste du först kalla 
