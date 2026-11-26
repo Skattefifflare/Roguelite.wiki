@@ -1,1 +1,1 @@
-qwertyu
+- allt som ritas ut på skärmen borde vara av typen Texture.
